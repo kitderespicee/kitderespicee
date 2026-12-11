@@ -16,6 +16,6 @@ I absolutely fucking hate ponytown. ponytown hates me.
 
 I don't like being around people I haven't even met yet. 
 
-I sometimes hate my life, but I have to love because my family thinks suicide is a sin, so I have to keep it to my thoughts. 
+I sometimes hate my life, but I have to live because my family thinks suicide is a sin, so I have to keep it to my thoughts. 
 
 go away now. thats it. 
