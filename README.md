@@ -1,21 +1,4 @@
-I'm so damn tired of putting stupid photo links everytime I change my fucking GitHub. 
+hi, I want to address something important. 
 
-hi. 
-
-my name is nafoosh, Luna, or spice. and if you know me irl, don't use my real name. i get uncomfortable. 
-
-I'm a minor, so if your over the age of 20 or 25 iwec, and get a job too. 
-
-my favorite character is burning spice cookie. I yumeship with him, he is my fictional mom. romantic yumes dni. 
-
-I'm a bit mean. 
-
-I sometimes hate my fucking friends and family except for my cat. 
-
-I absolutely fucking hate ponytown. ponytown hates me. 
-
-I don't like being around people I haven't even met yet. 
-
-I like math. 
-
-go away now. thats it. 
+Hey.. You know Lumine, right? Well, they've been exposed for some vile things and I thought I should let you know. in short they are a groomer and have done much more. https://x.com/healthychaos1 has a post about it linking a bunch of other stuff with evidence on her. 
+I just want to let you guys know I am NOT lumines friend anymore, I have blocked them on GitHub and unfollowed them, and if Lumine is seeing this, I order you to unfollow me, block me, remove me from the nomination IMMEDIATELY. I DO NOT WANT TO BE FUCKING ASSOCIATED WITH YOU ANYMORE. FUCK YOU AND EVERYONE WHO SUPPORTS YOU. 
