@@ -1,3 +1,6 @@
+<img width="735" height="486" alt="Untitled238_20261227104543" src="https://github.com/user-attachments/assets/22b2a6e9-1a55-4ef7-8fdd-284523aee670" />
+
+
 🌈 𐔌 . ⋮ 𝓑urning spice familial 🆈🆄🅼🅴 and i am his amazing daughter .ᐟ 🦄 🩵 𝜗𝜚  romantic doubles dni ˖ ° 𐂯 ゛s̶t̶r̶a̶i̶g̶h̶t̶ ⸝⸝ a̶l̶l̶y̶ ✩ .ᐟ ´u` 🌈 LOVING BURNING SPICE FOR OVER 700 DAYS!  ˃͈◡˂͈  і'm ᥲᥣs᥆ ᥲ ᥴrᥱᥲm ⍴ᥙ𝖿𝖿 ᥲᥒძ 𝗍ᥕіzzᥣᥡ gᥙmmᥡ ⍴ᥣᥲ𝗍᥆ᥒіᥴ ᥡᥙmᥱ! 🩵 𐔌՞⁔ෆ ̫ ෆ⁔՞𐦯 💖
 
 
